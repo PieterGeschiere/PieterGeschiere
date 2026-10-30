@@ -1,4 +1,4 @@
-# Hi, I'm Pieter Geschiere, also known as Cavep
+# Hi, I'm Pieter Geschiere (Cavep)
 
 I'm a HBO-ICT Software Engineering student at HZ University of Applied Sciences in Zeeland, currently doing my graduation internship at Saman Groep. I build web apps, games and mobile apps, and I host a lot of it myself.
 
